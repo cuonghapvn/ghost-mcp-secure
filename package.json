@@ -12,6 +12,7 @@
   "scripts": {
     "start": "node src/index.js",
     "start:http": "node src/http-server.js",
+    "test": "node --test test/*.test.mjs",
     "check": "node --check src/index.js && node --check src/http-server.js",
     "smoke:remote": "node test/smoke-remote.mjs",
     "deploy:cloud-run": "bash deploy/cloud-run.sh",
