@@ -1,8 +1,10 @@
 # Lộ trình Ghost MCP Secure
 
-Tóm từ README.md, REMOTE.md, SECURITY.md và lịch sử git (kiểm 8/11/2026). Repo không có backlog riêng; việc mới ghi thêm vào bảng dưới.
+Tóm từ README.md, REMOTE.md, SECURITY.md và lịch sử git (kiểm 8/11/2026). Việc mới mở bằng GitHub Issues, không ghi vào đây.
 
 Cập nhật lần cuối: 8/11/2026 (đưa repo vào Quy chuẩn repo v1 của holdings).
+
+Việc đang mở: xem GitHub Issues theo milestone (Đợt N).
 
 ## Trạng thái
 
@@ -16,14 +18,9 @@ Cập nhật lần cuối: 8/11/2026 (đưa repo vào Quy chuẩn repo v1 của 
 | Production Railway | project `superb-smile`, service `ghost-mcp-secure`, `/healthz` 200 ok · 0,2 s | ✅ Đang chạy |
 | Quy chuẩn repo v1 | `company.json`, `AGENTS.md`, `tools/health.py`, `docs/ROADMAP.md`, `logs/` | ✅ 8/11/2026 (đợt 5 holdings) |
 
-## Việc tiếp theo (chưa có lịch, cần anh chọn)
+## Việc tiếp theo
 
-| Việc | Ghi chú |
-|---|---|
-| Xác nhận cách deploy chính thức | Railway nối GitHub auto-deploy hay chỉ `railway up` thủ công; nếu muốn CD thì bật `DEPLOY_RAILWAY` + `RAILWAY_TOKEN` (cần anh duyệt) → cập nhật `deploy.pushDeploys` trong `company.json` |
-| Test tự động | Hiện `test` = `node --check`; cân nhắc thêm unit test cho `oauth.js`/`helpers.js` bằng `node:test` (không thêm dependency) và chạy `smoke:remote` trong CI |
-| Theo dõi phụ thuộc | `npm run audit` định kỳ; nâng `@modelcontextprotocol/sdk` khi có bản vá bảo mật |
-| Cloud Run | Script và workflow có sẵn nhưng chưa dùng; giữ hay bỏ tuỳ nhu cầu |
+Việc đang mở: xem GitHub Issues theo milestone (Đợt N). [Đợt 1](https://github.com/cuonghapvn/ghost-mcp-secure/milestone/1): 4 Issue mở (test tự động, chốt cách deploy, bật CD); thêm 1 Issue chưa gắn milestone (quyết giữ hay bỏ Cloud Run).
 
 ## Giới hạn đã biết (REMOTE.md "Remote caveats")
 

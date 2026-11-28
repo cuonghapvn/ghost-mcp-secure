@@ -27,5 +27,6 @@
     "status": { "cmd": "/usr/bin/python3 tools/health.py", "mutates": false, "description": "bảng sức khoẻ: git, /healthz production, node_modules" },
     "health": { "cmd": "/usr/bin/python3 tools/health.py --json", "mutates": false, "description": "sức khoẻ dạng JSON cho HQ" },
     "test":   { "cmd": "npm run check", "mutates": false, "description": "node --check src/index.js + src/http-server.js" }
-  }
+  },
+  "issues": { "provider": "github", "repo": "cuonghapvn/ghost-mcp-secure" }
 }
